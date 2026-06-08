@@ -1,0 +1,18 @@
+<%-- Sidebar include for admin pages --%>
+<div class="admin-shell">
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">OCMS</div>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="<%= request.getContextPath() %>/admin/dashboard" class="nav-item <%= request.getRequestURI().contains("/admin/dashboard") ? "active" : "" %>">Dashboard</a>
+            <a href="<%= request.getContextPath() %>/admin/complaints" class="nav-item <%= request.getRequestURI().contains("/admin/complaints") ? "active" : "" %>">Complaints</a>
+            <a href="<%= request.getContextPath() %>/admin/users" class="nav-item <%= request.getRequestURI().contains("/admin/users") ? "active" : "" %>">Users</a>
+            <a href="<%= request.getContextPath() %>/admin/staff" class="nav-item <%= request.getRequestURI().contains("/admin/staff") ? "active" : "" %>">Staff</a>
+            <a href="<%= request.getContextPath() %>/logout" class="nav-item">Logout</a>
+        </nav>
+    </aside>
+    <div class="content-area">
+        <!-- page content starts -->
+        
+        <!-- page content will be rendered after include -->
